@@ -1,17 +1,12 @@
-### 적합한 워크래프트 버전
+## 적합한 워크래프트 버전
 1.28.5
-### 다음의 언어로 작성됨
-vJass
 
-<br>
 
 ## 링크
-### 소스 코드
-https://github.com/escaco95/Warcraft-III-Libraries/blob/escaco/2019/Clock.j
-### TESH 인텔리센스
-https://github.com/escaco95/Warcraft-III-Libraries/blob/escaco/2019/Clock.Intellisense.txt
+[소스 코드(vJass)](https://github.com/escaco95/Warcraft-III-Libraries/blob/escaco/2019/Clock.j)
 
-<br>
+[TESH 인텔리센스(txt)](https://github.com/escaco95/Warcraft-III-Libraries/blob/escaco/2019/Clock.Intellisense.txt)
+
 
 ## 개요
 기존 jass에서 timer와 timerdialog의 형태로 지원되었던 타이머, 타이머 창 기능을 하나로 통합하여 관리할 수 있는 개체입니다.<br>
