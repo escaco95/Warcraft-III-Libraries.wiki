@@ -1,4 +1,3 @@
-# clock
 ### 적합한 워크래프트 버전
 1.28.5
 ### 다음의 언어로 작성됨
@@ -18,5 +17,31 @@ local timerdialog td = CreateTimerDialog()
 위 jass 코드는 clock 인스턴스를 사용하여 다음과 같이 구현하는 것으로, 동일한 결과물을 얻을 수 있습니다.<br>
 ```
 local clock c = CreateClock()
+```
+또한, 사용자의 개발 취향에 맞게 `struct method`와 `function`을 사용하여 인스턴스를 제어할 수 있습니다.<br>
+```
+scope UsingClockWithFunction initializer main
+    private function OnClockExpired takes nothing returns nothing
+        call DestroyClock( GetExpiredClock() )
+    endfunction
+    private function main takes nothing returns nothing
+        local clock c = CreateClock()
+        call ClockSetTitle( c, "임의의 타이머 창 제목" )
+        call StartClock( c, 20.0, false, function OnClockExpired )
+        call ClockDisplay( c, true )
+    endfunction
+endscope
+
+scope UsingClockWithMethod initializer main
+    private function OnClockExpired takes nothing returns nothing
+        call clock.expired.destroy() // or clock.getExpired()
+    endfunction
+    private function main takes nothing returns nothing
+        local clock c = clock.create()
+        set c.title = "임의의 타이머 창 제목"
+        call c.start( 20.0, false, function OnClockExpired )
+        set c.visible = true
+    endfunction
+endscope
 ```
 ***
