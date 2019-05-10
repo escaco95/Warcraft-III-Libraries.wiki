@@ -3,11 +3,16 @@
 ### 다음의 언어로 작성됨
 vJass
 
+<br>
+
 ## 링크
 ### 소스 코드
 https://github.com/escaco95/Warcraft-III-Libraries/blob/escaco/2019/Clock.j
 ### TESH 인텔리센스
 https://github.com/escaco95/Warcraft-III-Libraries/blob/escaco/2019/Clock.Intellisense.txt
+
+<br>
+
 ## 개요
 기존 jass에서 timer와 timerdialog의 형태로 지원되었던 타이머, 타이머 창 기능을 하나로 통합하여 관리할 수 있는 개체입니다.<br>
 ```Objective-J
@@ -20,6 +25,9 @@ local clock c = CreateClock()
 ```
 또한, 사용자의 개발 취향에 맞게 `struct method`와 `function`을 사용하여 인스턴스를 제어할 수 있습니다.<br>
 ```Objective-J
+//
+// 함수 호출을 기반으로 한 clock 개체 작업
+//
 scope UsingClockWithFunction initializer main
     private function OnClockExpired takes nothing returns nothing
         call DestroyClock( GetExpiredClock() )
@@ -32,6 +40,9 @@ scope UsingClockWithFunction initializer main
     endfunction
 endscope
 
+//
+// 메소드 호출을 기반으로 한 clock 개체 작업
+//
 scope UsingClockWithMethod initializer main
     private function OnClockExpired takes nothing returns nothing
         call clock.expired.destroy() // 또는, clock.getExpired()
@@ -44,4 +55,7 @@ scope UsingClockWithMethod initializer main
     endfunction
 endscope
 ```
+
+<br>
+
 ***
