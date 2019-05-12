@@ -29,5 +29,11 @@ endfunction
 ```
 
 
+## 업데이트 로그
+### 190512.1606
+```
+함수 추가 CreateUnitsVJ( integer amount, player id, integer unitid, real x, real y, real face )
+인텔리센스와 소스 코드 통합
+```
 ***
 [대문으로](https://github.com/escaco95/Warcraft-III-Libraries/wiki/Home)
