@@ -72,4 +72,4 @@ endscope
 
 
 ***
-[Home](https://github.com/escaco95/Warcraft-III-Libraries/wiki/Home)
+[대문으로](https://github.com/escaco95/Warcraft-III-Libraries/wiki/Home)
