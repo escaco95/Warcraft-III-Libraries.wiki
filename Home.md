@@ -9,7 +9,7 @@ Ctrl+F 후 원하는 키워드 검색
 
 <br>
 
-# 자료구조
+# 자료구조 Wrapper
 
 ## [clock](https://github.com/escaco95/Warcraft-III-Libraries/wiki/clock)
 ```
