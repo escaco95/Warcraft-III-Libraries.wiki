@@ -22,5 +22,10 @@ Ctrl+F 후 원하는 키워드 검색
 ```
 키워드: `멀티보드, multiboard, multiboarditem, 상황판, 인터페이스, struct, 구조체`
 
-# Warcraft III Usemap Forum UI
+# 기능 확장/개선
 
+## Warcraft III Usemap Forum UI
+```
+스크립트의 직관성을 높이기 위해 기존 BJ 함수들의 단점을 개선한 라이브러리.
+```
+키워드: `UI, 포럼, BJ, 개선, 라이브러리, 가독성, 직관성, 코드`
