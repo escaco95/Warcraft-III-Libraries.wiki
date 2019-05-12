@@ -7,6 +7,8 @@ vJass를 활용한 워크래프트 유즈맵 제작을 손쉽게 뚝딱!
 다음의 기능이 필요하시다면 한번쯤 참고해 보세요<br>
 Ctrl+F 후 원하는 키워드 검색
 
+<br>
+
 # 자료구조
 
 ## [clock](https://github.com/escaco95/Warcraft-III-Libraries/wiki/clock)
@@ -22,9 +24,11 @@ Ctrl+F 후 원하는 키워드 검색
 ```
 키워드: `멀티보드, multiboard, multiboarditem, 상황판, 인터페이스, struct, 구조체`
 
+<br>
+
 # 기능 확장/개선
 
-## Warcraft III Usemap Forum UI
+## [Warcraft III Usemap Forum UI(CommonVJ)](https://github.com/escaco95/Warcraft-III-Libraries/wiki/CommonVJ)
 ```
 스크립트의 직관성을 높이기 위해 기존 BJ 함수들의 단점을 개선한 라이브러리.
 ```
