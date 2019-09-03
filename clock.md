@@ -12,7 +12,7 @@
 기존 jass에서 timer와 timerdialog의 형태로 지원되었던 타이머, 타이머 창 기능을 하나로 통합하여 관리할 수 있는 개체입니다.<br>
 ```Objective-J
 local timer t = CreateTimer()
-local timerdialog td = CreateTimerDialog()
+local timerdialog td = CreateTimerDialog(t)
 ```
 위 jass 코드는 clock 인스턴스를 사용하여 다음과 같이 구현하는 것으로, 동일한 결과물을 얻을 수 있습니다.<br>
 ```Objective-J
