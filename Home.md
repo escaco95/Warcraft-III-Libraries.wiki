@@ -38,7 +38,7 @@ Ctrl+F 후 원하는 키워드 검색
 
 # 더 깊게!
 
-## [Warcraft Object/Reader/Writer](https://github.com/escaco95/Warcraft-III-Libraries/wiki/Warcraft-Object-Reader-Writer)
+## [Warcraft Object/Reader/Writer](https://github.com/escaco95/Warcraft-III-Libraries/wiki/C%23-Warcraft-Object-Reader-Writer)
 ```
 워크래프트 오브젝트 정보를 읽어들이거나, 수정하고, 저장할 수 있는 C# 코드
 ```
